@@ -1,0 +1,9 @@
+{
+  "devDependencies": {
+    "@prisma/client": "^6.19.3",
+    "prisma": "^6.19.3"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
